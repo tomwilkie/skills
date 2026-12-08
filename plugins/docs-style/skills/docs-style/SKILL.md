@@ -54,7 +54,7 @@ Apply these to every document, every time.
 - **No directional language.** Not "the table above", "the section below", "on the right". Use
   "preceding" and "following", or name the section. It is an accessibility rule, and it is also
   why a reordered document does not quietly start lying.
-- **Link text describes its destination.** "See [_Deploying_](docs/deploying.md)",
+- **Link text describes its destination.** For example, `"See [_Deploying_](docs/deploying.md)"`,
   never "click [here]" or "read [this]".
 - **Spell out an abbreviation on first use** unless everyone knows it (API, CSS, HTML, HTTP,
   JSON, SDK, SQL, URL). No `e.g.` or `i.e.` — write "for example" and "that is". No full stops
