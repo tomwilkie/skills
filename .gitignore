@@ -1,0 +1,17 @@
+# Ignore everything by default, then allow the project's own files.
+*
+!*/
+!.gitignore
+!.claude-plugin/**
+!.github/**
+!plugins/**
+!CLAUDE.md
+!README.md
+!LICENSE
+!renovate.json
+
+# Never commit these, even inside allowed directories.
+.DS_Store
+.env
+.env.*
+*.log

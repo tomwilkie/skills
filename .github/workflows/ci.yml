@@ -51,6 +51,7 @@ jobs:
 
       - uses: agent-sh/agnix@7958578dddcba2eeea7e4c357f1fe47ae8e7af64 # v0.62.1
         with:
+          # renovate: datasource=github-releases depName=agent-sh/agnix
           version: v0.62.1
           target: claude-code
 
