@@ -21,12 +21,12 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 26
 
       - name: Install Claude Code
-        run: npm install --global @anthropic-ai/claude-code@2.1.332
+        run: npm install --global @anthropic-ai/claude-code@2.1.337
 
       # Not --strict: the only warning today is that plugin.json has no
       # "version", which is optional for plugins in this marketplace.
