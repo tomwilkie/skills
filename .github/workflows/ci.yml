@@ -26,7 +26,7 @@ jobs:
           node-version: 26
 
       - name: Install Claude Code
-        run: npm install --global @anthropic-ai/claude-code@2.1.339
+        run: npm install --global @anthropic-ai/claude-code@2.1.340
 
       # Not --strict: the only warning today is that plugin.json has no
       # "version", which is optional for plugins in this marketplace.
