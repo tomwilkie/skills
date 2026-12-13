@@ -1,5 +1,7 @@
 # Skills
 
+[![CI](https://github.com/tomwilkie/skills/actions/workflows/ci.yml/badge.svg)](https://github.com/tomwilkie/skills/actions/workflows/ci.yml)
+
 A [Claude Code plugin marketplace](https://code.claude.com/docs/en/plugin-marketplaces) of skills
 shared across projects.
 
