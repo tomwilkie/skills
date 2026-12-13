@@ -18,6 +18,12 @@
       "source": "./plugins/clean",
       "description": "Tidy a git checkout after a session: remove worktrees and branches whose pull requests have merged, update the default branch, and report what is left outstanding",
       "category": "productivity"
+    },
+    {
+      "name": "pytest-style",
+      "source": "./plugins/pytest-style",
+      "description": "How to write pytest tests that stay small and trustworthy: mocking boundaries, test structure, fixtures and parametrization",
+      "category": "development"
     }
   ]
 }

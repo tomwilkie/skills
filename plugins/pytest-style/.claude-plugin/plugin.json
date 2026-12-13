@@ -1,0 +1,8 @@
+{
+  "name": "pytest-style",
+  "description": "How to write pytest tests that stay small and trustworthy: mocking boundaries, test structure, fixtures and parametrization",
+  "author": {
+    "name": "Tom Wilkie"
+  },
+  "repository": "https://github.com/tomwilkie/skills"
+}
