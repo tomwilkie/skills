@@ -49,10 +49,10 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: agent-sh/agnix@108d6fb536263c31e3f74add2539dd54cb08d2de # v0.66.1
+      - uses: agent-sh/agnix@be90e22ebdfb216b12367209f5f19a4483678c19 # v0.66.2
         with:
           # renovate: datasource=github-releases depName=agent-sh/agnix
-          version: v0.66.1
+          version: v0.66.2
           target: claude-code
 
   shellcheck:
