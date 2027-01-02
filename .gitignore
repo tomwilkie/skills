@@ -5,6 +5,7 @@
 !.claude-plugin/**
 !.github/**
 !plugins/**
+!AGENTS.md
 !CLAUDE.md
 !README.md
 !LICENSE
